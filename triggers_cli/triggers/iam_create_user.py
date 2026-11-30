@@ -20,10 +20,10 @@ def main():
     )
 
     LOGGER.info(f"""
-        [+] User successfully created:
-            Arn: {creation['User']['Arn']}
-            UserId: {creation['User']['UserId']}
-            UserName: {creation['User']['UserName']}
+    [+] User successfully created:
+    Arn: {creation['User']['Arn']}
+    UserId: {creation['User']['UserId']}
+    UserName: {creation['User']['UserName']}
     """)
 
     iam.delete_user(
@@ -31,10 +31,10 @@ def main():
     )
 
     LOGGER.info(f"""
-        [+] User successfully deleted:
-            Arn: {creation['User']['Arn']}
-            UserId: {creation['User']['UserId']}
-            UserName: {creation['User']['UserName']}
+    [+] User successfully deleted:
+    Arn: {creation['User']['Arn']}
+    UserId: {creation['User']['UserId']}
+    UserName: {creation['User']['UserName']}
     """)
 
 if __name__ == "__main__":
