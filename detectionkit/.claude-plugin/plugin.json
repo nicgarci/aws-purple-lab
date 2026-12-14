@@ -1,0 +1,8 @@
+{
+  "name": "detectionkit",
+  "version": "0.1.0",
+  "description": "Validate detection rules on an AWS Purple Team environment by triggering AWS API Calls and sending the alerts to a Telegram channel.",
+  "author": {
+    "name": "nicgarc"
+  }
+}
